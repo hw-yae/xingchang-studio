@@ -1,0 +1,45 @@
+# Source only. Keep projects, imports, render caches, local settings and secrets private.
+*
+
+# Allow the directories that contain shipped files.
+!/skills/
+!/skills/product-film/
+!/skills/product-film/agents/
+!/skills/product-film/references/
+!/skills/product-film/scripts/
+!/tests/
+!/tools/
+!/web/
+
+# Keep this list in sync with tools/package.py.
+!/.gitattributes
+!/.gitignore
+!/AGENTS.md
+!/LICENSE
+!/README.md
+!/skills/product-film/SKILL.md
+!/skills/product-film/agents/openai.yaml
+!/skills/product-film/references/operation.md
+!/skills/product-film/scripts/assembly.py
+!/skills/product-film/scripts/assembly_render.py
+!/skills/product-film/scripts/assembly_scene.py
+!/skills/product-film/scripts/blender_batch.py
+!/skills/product-film/scripts/build_scene.py
+!/skills/product-film/scripts/edit_reel.py
+!/skills/product-film/scripts/handoff.py
+!/skills/product-film/scripts/layer_tracks.py
+!/skills/product-film/scripts/mechanism.py
+!/skills/product-film/scripts/mesh_inspect.py
+!/skills/product-film/scripts/model_recipe.py
+!/skills/product-film/scripts/pipeline.py
+!/skills/product-film/scripts/showcase.py
+!/studio.py
+!/tests/test_package.py
+!/tests/test_studio.py
+!/tools/package.py
+!/web/app.js
+!/web/index.html
+!/web/orbit.js
+!/web/style.css
+!/产品工作台使用说明.md
+!/启动产品工作台.cmd

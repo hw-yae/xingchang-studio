@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品设计与展示片"
+  short_description: "从桌面调研与产品定义到参考图、三维建模、分镜预演和动画交付"
+  default_prompt: "用 $product-film 在当前目录从一句产品想法开始设计，先给我可核查的调研结果和待选的设计方向。"
